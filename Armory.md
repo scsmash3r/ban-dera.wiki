@@ -12,3 +12,6 @@
 
 ### Tactical
 - https://napishi.me/ - write a letter to sane russians
+
+### Field Manuals
+- https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2
