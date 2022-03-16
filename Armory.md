@@ -8,4 +8,4 @@
 ```docker run --rm -it pocketsunflower/pyrizhok:latest https://www.banki.ru 443 TCP```
 
 - https://playforukraine.life/ - play game, script does the rest (targets: banking systems)
-
+- https://github.com/rickgds80/rick_dos - PERL bazooka with loadbalancing check, tor + proxychains examples in readme
