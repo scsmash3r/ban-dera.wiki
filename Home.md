@@ -1,1 +1,1 @@
-Welcome to the ban-dera wiki!
+Visit [[armory]]
