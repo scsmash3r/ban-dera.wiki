@@ -9,3 +9,6 @@
 
 - https://playforukraine.life/ - play game, script does the rest (targets: banking systems)
 - https://github.com/rickgds80/rick_dos - PERL bazooka with loadbalancing check, tor + proxychains examples in readme
+
+### Tactical
+- https://napishi.me/ - write a letter to sane russians
