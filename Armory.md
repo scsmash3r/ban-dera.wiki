@@ -14,8 +14,9 @@
 - https://github.com/rickgds80/rick_dos - PERL bazooka with loadbalancing check, tor + proxychains examples in readme
 
 ### Bairaktars
-- https://war.apexi.tech - attack UI (targets can be added manually)
-- https://playforukraine.life/ - play game, script does the rest (targets: banking systems)
+- https://obijmy.com - most simple, open tab and see your PC do the rest (VPN advised)
+- https://war.apexi.tech - attack UI (targets can be added manually, VPN advised)
+- https://playforukraine.life/ - play game, script does the rest (targets: banking systems). VPN advised
 
 ### Tactical
 - https://napishi.me/ - write a letter to sane russians
