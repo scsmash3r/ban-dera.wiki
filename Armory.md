@@ -11,8 +11,11 @@
 
 ```docker run -it --rm --pull always ghcr.io/porthole-ascend-cinnamon/mhddos_proxy:latest -c https://pastebin.com/raw/vLN81LDa -t 1000 --debug```
 
-- https://playforukraine.life/ - play game, script does the rest (targets: banking systems)
 - https://github.com/rickgds80/rick_dos - PERL bazooka with loadbalancing check, tor + proxychains examples in readme
+
+### Bairaktars
+- https://war.apexi.tech - attack UI (targets can be added manually)
+- https://playforukraine.life/ - play game, script does the rest (targets: banking systems)
 
 ### Tactical
 - https://napishi.me/ - write a letter to sane russians
