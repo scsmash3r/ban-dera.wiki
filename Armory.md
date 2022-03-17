@@ -20,5 +20,7 @@
 ### Field Manuals
 - https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2
 
-#### Enemy Diaries
+---
+
+#### 🩸 Enemy Diaries
 - https://docs.google.com/spreadsheets/d/1H3xPB4PgWeFcHjZ7NOPtrcya_Ua4jUolWm-7z9-jSpQ/htmlview?pru=AAABf7szLqc*-pq5VfO3-ZdKySa2td_ErQ# - collects all the sources about our tools; handy for overview as an 'enemy-eye' view ;)
