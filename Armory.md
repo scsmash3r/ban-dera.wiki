@@ -18,8 +18,8 @@
 - https://napishi.me/ - write a letter to sane russians
 
 ### Field Manuals
-- https://slink.news/
-- https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2
+- https://slink.news/ - manuals for cyberwarriors on how to join the fight (mainly ddos stuff, vpn explanations; english)
+- https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2 - інструкції щодо ддос українською (що це, як правильно та ін.)
 
 ---
 
