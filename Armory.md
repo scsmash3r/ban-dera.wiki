@@ -1,6 +1,11 @@
 ### Main armories
 - https://t.me/ivukr 
 - https://t.me/itarmyofukraine2022
+- https://t.me/ITArMOfUKEnG100 (English)
+
+### Targets
+- ➡️ Please monitor [main-armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on.
+- DERA's all-target list, syncing with Telegram channel from time to time: https://raw.githubusercontent.com/scsmash3r/ban-dera/master/database/seeders/TargetSeeder.php
 
 ### Bullets
 - https://github.com/pocket-sunflower/palyanytsya - docker wrapper around MHDDoS
@@ -22,6 +27,7 @@
 - https://napishi.me/ - write a letter to sane russians
 
 ### Field Manuals
+- 🔥 https://github.com/danieldanielecki/IT-ARMY-of-Ukraine-Resources-in-English/blob/main/README.md
 - https://slink.news/ - manuals for cyberwarriors on how to join the fight (mainly ddos stuff, vpn explanations; english)
 - https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2 - інструкції щодо ддос українською (що це, як правильно та ін.)
 
