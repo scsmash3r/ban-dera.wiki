@@ -1,13 +1,13 @@
-### Main armories
+### ⭐ Main armories
 - https://t.me/ivukr 
 - https://t.me/itarmyofukraine2022
 - https://t.me/ITArMOfUKEnG100 (English)
 
 ### Strategy & Tactics
-- ⭐ [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/view)
+- [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/view)
 
 ### Targets
-- ➡️ Please monitor [main-armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on. Also rely on coordination file linked up above.
+- ➡️ Please monitor [⭐ main armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on. Also rely on coordination file linked up above.
 - DERA's all-target list, syncing with Telegram channel from time to time: [TargetSeeder](https://raw.githubusercontent.com/vnestoruk/ban-dera/master/database/seeders/TargetSeeder.php)
 - https://ghostbin.com/M0J1B/raw - IP ranges of russia including hoster/ISP (should be carefully filtered, there are some `Cloudflare Warp` nets, in example, that should be omitted as a target)
 
