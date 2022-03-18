@@ -4,7 +4,7 @@
 - https://t.me/ITArMOfUKEnG100 (English)
 
 ### Strategy & Tactics
-- ⭐ [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/htmlview#gid=0)
+- ⭐ [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/view)
 
 ### Targets
 - ➡️ Please monitor [main-armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on. Also rely on coordination file linked up above.
