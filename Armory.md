@@ -2,6 +2,7 @@
 - https://t.me/ivukr 
 - https://t.me/itarmyofukraine2022
 - https://t.me/ITArMOfUKEnG100 (English)
+- https://t.me/ddos_separ (Кібер-Козаки)
 
 ### Strategy & Tactics
 - [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/view)
