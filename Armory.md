@@ -5,6 +5,7 @@
 - https://t.me/ddos_separ (Кібер-Козаки)
 
 ### Strategy & Tactics
+- [📓 Digital Combatant Cyber War v.1.1](https://t.me/ITArMOfUKEnG100/275)
 - [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/view)
 
 ### Targets
