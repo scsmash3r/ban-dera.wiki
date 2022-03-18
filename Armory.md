@@ -9,7 +9,7 @@
 ### Targets
 - ➡️ Please monitor [main-armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on. Also rely on coordination file linked up above.
 - DERA's all-target list, syncing with Telegram channel from time to time: [TargetSeeder](https://raw.githubusercontent.com/vnestoruk/ban-dera/master/database/seeders/TargetSeeder.php)
-- https://ghostbin.com/M0J1B/raw - IP ranges of russia including hoster/ISP
+- https://ghostbin.com/M0J1B/raw - IP ranges of russia including hoster/ISP (should be carefully filtered, there are some `Cloudflare Warp` nets, in example, that should be omitted as a target)
 
 ### Bullets
 - https://github.com/pocket-sunflower/palyanytsya - docker wrapper around MHDDoS
