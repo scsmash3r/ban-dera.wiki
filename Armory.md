@@ -3,9 +3,12 @@
 - https://t.me/itarmyofukraine2022
 - https://t.me/ITArMOfUKEnG100 (English)
 
+### Strategy & Tactics
+- ⭐ [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/htmlview#gid=0)
+
 ### Targets
-- ➡️ Please monitor [main-armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on.
-- DERA's all-target list, syncing with Telegram channel from time to time: https://raw.githubusercontent.com/scsmash3r/ban-dera/master/database/seeders/TargetSeeder.php
+- ➡️ Please monitor [main-armories](#main-armories) and see latest posts in that groups to acquire latest targets to work on. Also rely on coordination file linked up above.
+- DERA's all-target list, syncing with Telegram channel from time to time: [TargetSeeder](https://raw.githubusercontent.com/vnestoruk/ban-dera/master/database/seeders/TargetSeeder.php)
 
 ### Bullets
 - https://github.com/pocket-sunflower/palyanytsya - docker wrapper around MHDDoS
