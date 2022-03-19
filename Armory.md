@@ -46,6 +46,8 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 
 ### Field Manuals
 - 🔥 https://github.com/danieldanielecki/IT-ARMY-of-Ukraine-Resources-in-English/blob/main/README.md
+- [Подготовка виртуальной рабочей среды с ОС Kali Linux + VPN](https://telegra.ph/Podgotovka-virtualnoj-rabochej-sredi-s-OS-Kali-LinuxProtonVPN-03-18)
+- 🇺🇦 [Інструкція з користування байрактаром "Death by 1000 Needles"](https://telegra.ph/Death-by-1000-needles-03-17)
 - https://slink.news/ - manuals for cyberwarriors on how to join the fight (mainly ddos stuff, vpn explanations; english)
 - https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2 - інструкції щодо ддос українською (що це, як правильно та ін.)
 
