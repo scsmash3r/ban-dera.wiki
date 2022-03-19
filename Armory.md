@@ -43,6 +43,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 
 ### Tactical
 - https://napishi.me/ - write a letter to sane russians
+- https://1920.in/ - send some more emails or SMS
 
 ### Field Manuals
 - [Подготовка виртуальной рабочей среды с ОС Kali Linux + VPN](https://telegra.ph/Podgotovka-virtualnoj-rabochej-sredi-s-OS-Kali-LinuxProtonVPN-03-18)
