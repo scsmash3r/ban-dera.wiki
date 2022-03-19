@@ -39,6 +39,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://obijmy.com - most simple, open tab and see your PC do the rest (VPN advised)
 - https://war.apexi.tech - attack UI (targets can be added manually, VPN advised)
 - https://playforukraine.life/ - play game, script does the rest (targets: banking systems). VPN advised
+- ddossepar.github.io/attack.html?url=https://www.sberbank.ru/ru/person&threads=1&speed=50 - in testing mode, needs validation on efficiency
 
 ### Tactical
 - https://napishi.me/ - write a letter to sane russians
