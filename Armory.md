@@ -11,7 +11,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://t.me/ddos_separ (Кібер-Козаки)
 
 ### Strategy & Tactics
-- [📓 Digital Combatant Cyber War v.1.1](https://t.me/ITArMOfUKEnG100/275)
+- 🔥 https://github.com/danieldanielecki/IT-ARMY-of-Ukraine-Resources-in-English/blob/main/README.md
 - [IT-ARMY Coordination File](https://docs.google.com/spreadsheets/d/1xDbYcqCteABOZo3gGGP2uHG-0i3f-UuMGbNZ-Bo_W8Q/view)
 
 ### Camo
@@ -45,7 +45,6 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://napishi.me/ - write a letter to sane russians
 
 ### Field Manuals
-- 🔥 https://github.com/danieldanielecki/IT-ARMY-of-Ukraine-Resources-in-English/blob/main/README.md
 - [Подготовка виртуальной рабочей среды с ОС Kali Linux + VPN](https://telegra.ph/Podgotovka-virtualnoj-rabochej-sredi-s-OS-Kali-LinuxProtonVPN-03-18)
 - 🇺🇦 [Інструкція з користування байрактаром "Death by 1000 Needles"](https://telegra.ph/Death-by-1000-needles-03-17)
 - https://slink.news/ - manuals for cyberwarriors on how to join the fight (mainly ddos stuff, vpn explanations; english)
