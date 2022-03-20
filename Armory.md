@@ -53,6 +53,9 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://slink.news/ - manuals for cyberwarriors on how to join the fight (mainly ddos stuff, vpn explanations; english)
 - https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2 - інструкції щодо ддос українською (що це, як правильно та ін.)
 
+### Knowledge Databases
+- [MazeBolt Knowledge Base](https://kb.mazebolt.com/) - explains what are DDoS, SQL attacks, Layer 7/3/4 and other types of cyberattacks
+
 ---
 
 #### 🩸 Enemy Diaries
