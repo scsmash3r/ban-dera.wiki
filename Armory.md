@@ -10,6 +10,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://t.me/ITArMOfUKEnG100 (English)
 - https://t.me/ddos_separ (Кібер-Козаки)
 - https://t.me/ukrainian_reaper_ddos (Украинский Жнец)
+- https://t.me/stoprussiachannel (Various tasks)
 
 ### Strategy & Tactics
 - 🔥 https://github.com/danieldanielecki/IT-ARMY-of-Ukraine-Resources-in-English/blob/main/README.md
@@ -45,6 +46,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 ### Tactical
 - https://napishi.me/ - write a letter to sane russians
 - https://1920.in/ - send some more emails or SMS
+- https://telegra.ph/Obshchaya-instrukciya-po-borbe-s-kanalami-okkupantov-03-01
 
 ### Field Manuals
 - [Подготовка виртуальной рабочей среды с ОС Kali Linux + VPN](https://telegra.ph/Podgotovka-virtualnoj-rabochej-sredi-s-OS-Kali-LinuxProtonVPN-03-18)
