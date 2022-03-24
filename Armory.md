@@ -45,6 +45,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://ddossepar.github.io/attack.html?url=https://www.sberbank.ru/ru/person&threads=1&speed=50 - in testing mode, needs validation on efficiency
 
 ### Tactical
+- https://zarmy.rip/ - send a message to the Belarusian army and their relatives
 - https://napishi.me/ - write a letter to sane russians
 - https://1920.in/ - send some more emails or SMS
 - https://telegra.ph/Obshchaya-instrukciya-po-borbe-s-kanalami-okkupantov-03-01
