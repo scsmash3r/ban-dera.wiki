@@ -66,3 +66,4 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://docs.google.com/spreadsheets/d/1H3xPB4PgWeFcHjZ7NOPtrcya_Ua4jUolWm-7z9-jSpQ/htmlview?pru=AAABf7szLqc*-pq5VfO3-ZdKySa2td_ErQ# - collects all the sources about our tools; handy for overview as an 'enemy-eye' view ;)
 - https://opendatabot.ua/analytics/russian-software - перелік програмного забезпечення російського походження + альтернативи
 - https://ddosecrets.com/wiki/Roskomnadzor - Anon RKN dumps, can be useful for data analysis
+- https://mega.nz/folder/NJoBUYSZ#uOAMx6s9m5PGNDTcMCR7NA + https://mega.nz/folder/xgllXCDB#XgBMAEpc9zNYHtq0TIAQjQ - banks of russia various documents
