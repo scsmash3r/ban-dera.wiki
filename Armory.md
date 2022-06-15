@@ -55,7 +55,6 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - 🇺🇦 [Інструкція з користування байрактаром "Death by 1000 Needles"](https://telegra.ph/Death-by-1000-needles-03-17)
 - 🇺🇦 [MHDDoS - Win/MacOS/Termux/Linux](https://telegra.ph/MHDDoS---Hybrid-Edition-03-17)
 - https://ua-help.pp.ua/ua/ddos - хаб допомоги українцям
-- 🇺🇸 https://slink.news/ - manuals for cyberwarriors on how to join the fight (mainly ddos stuff, vpn explanations; english)
 - https://tarahtino.notion.site/tarahtino/DDoS-1505b74f6f8443768dc47e0f4d2ee8b2 - інструкції щодо ддос українською (що це, як правильно та ін.)
 
 ### Knowledge Databases
