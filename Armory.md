@@ -11,6 +11,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://t.me/ddos_separ (Кібер-Козаки)
 - https://t.me/ukrainian_reaper_ddos (Украинский Жнец)
 - https://t.me/stoprussiachannel (Various tasks)
+- https://github.com/opengs/uashield
 
 ### Strategy & Tactics
 - 🔥 https://github.com/danieldanielecki/IT-ARMY-of-Ukraine-Resources-in-English/blob/main/README.md
