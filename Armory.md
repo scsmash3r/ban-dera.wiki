@@ -50,6 +50,7 @@ Mirror: [📓 Digital Combatant Cyber War](https://t.me/ITArMOfUKEnG100/275)
 - https://napishi.me/ - write a letter to sane russians
 - https://1920.in/ - send some more emails or SMS
 - https://telegra.ph/Obshchaya-instrukciya-po-borbe-s-kanalami-okkupantov-03-01
+- https://t.me/zenyk_bot - bot to write to russians
 
 ### Field Manuals
 - [Подготовка виртуальной рабочей среды с ОС Kali Linux + VPN](https://telegra.ph/Podgotovka-virtualnoj-rabochej-sredi-s-OS-Kali-LinuxProtonVPN-03-18)
